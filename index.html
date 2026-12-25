@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://immopilot.lu/">
 <meta property="og:title" content="immopilot – Gestion immobilière au Luxembourg">
-<meta property="og:description" content="Loyers, baux et décomptes de charges en un seul endroit. Conçu pour les propriétaires privés au Luxembourg.">
+<meta property="og:description" content="Loyers, baux et décomptes de charges en un seul endroit. Pour les propriétaires privés au Luxembourg.">
 <meta property="og:image" content="https://immopilot.lu/img/og-fr.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -32,7 +32,7 @@
 <!-- ── Twitter Card ── -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="immopilot – Gestion immobilière au Luxembourg">
-<meta name="twitter:description" content="Loyers, baux et décomptes de charges en un seul endroit. Conçu pour les propriétaires privés au Luxembourg.">
+<meta name="twitter:description" content="Loyers, baux et décomptes de charges en un seul endroit. Pour les propriétaires privés au Luxembourg.">
 <meta name="twitter:image" content="https://immopilot.lu/img/og-fr.png">
 
 <!-- ── Schema.org SoftwareApplication ── -->
@@ -98,7 +98,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:inh
 .in{max-width:1240px;margin:auto;padding-inline:max(5vw,18px)}.band{padding-block:clamp(64px,8vw,120px)}
 .lead{font-size:19px;color:var(--soft);max-width:56ch;margin-top:18px}.small{font-size:14px;color:var(--soft)}
 .go{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:8px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;border:0;transition:background .2s}
-.go:hover{background:#17335f}.go.w{background:#fff;color:var(--ink)}.go.w:hover{background:var(--lamp)}
+.go:hover{background:#17335f}.go.w{background:var(--lamp);color:var(--ink)}.go.w:hover{background:#ffc85c}
 nav{position:sticky;top:0;z-index:20;background:#fff}nav .in{display:flex;align-items:center;gap:30px;height:72px}
 nav img{height:44px;width:auto;display:block}.logo{margin-right:auto}.tabsn{display:flex;gap:28px;align-self:stretch}.tabsn a{display:flex;align-items:center;border-bottom:3px solid transparent;border-top:3px solid transparent}.tabsn a[aria-current]{border-bottom-color:var(--blue);font-weight:600!important}nav a:not(.go){text-decoration:none;font-weight:500;font-size:16px}nav .go{min-height:44px;padding:0 18px;font-size:16px}
 @media(max-width:900px){nav .in{gap:0 16px;flex-wrap:wrap;height:auto;padding-top:10px}.tabsn{order:9;width:100%;height:48px;gap:22px;overflow-x:auto;scrollbar-width:none}.tabsn a{flex:none}html{scroll-padding-top:130px}}@media(max-width:420px){nav img{height:34px}nav .go{padding:0 13px;font-size:15px}nav a.l{font-size:15px}}
@@ -129,14 +129,14 @@ output,.t{font-variant-numeric:tabular-nums}
 .quiz{display:grid;grid-template-columns:minmax(0,1fr) 380px minmax(0,1fr);gap:44px;margin-top:52px;align-items:start}
 .pile h3{padding-bottom:14px;border-bottom:2px solid var(--ink)}.pile ul{list-style:none;padding:0}.pile li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;justify-content:space-between}
 .pile li i{font-style:normal;font-weight:700}.pile li.y i{color:var(--ok)}.pile li.n i{color:var(--no)}.pile li.leer{color:var(--soft)}.pile li.new{animation:lit .9s}@keyframes lit{from{background:var(--lamp)}}
-.bill{background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px rgba(22,34,58,.16);padding:26px 28px 28px;min-height:382px;display:flex;flex-direction:column;transition:background .25s,border-color .25s}
+.bill{background:var(--lamp);border:1px solid #efbd5c;box-shadow:0 18px 40px rgba(22,34,58,.16);padding:26px 28px 28px;min-height:382px;display:flex;flex-direction:column;transition:background .25s,border-color .25s}
 .bill.in1{animation:drop .4s}@keyframes drop{from{transform:translateY(-22px);opacity:0}}
 .bill.y{background:var(--okb);border-color:var(--ok);animation:yes .4s}.bill.n{background:var(--nob);border-color:var(--no);animation:shake .4s}
 @keyframes yes{50%{transform:scale(1.025)}}@keyframes shake{25%{transform:translateX(-8px)}60%{transform:translateX(7px)}}
 .bill .big{font-size:clamp(28px,8vw,36px);margin:auto 0 12px}.bill p{margin-bottom:auto}.say2{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;margin:20px 0 14px}
 .say2 b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;color:#fff;font-size:21px}.y .say2{color:var(--ok)}.y .say2 b{background:var(--ok)}.n .say2{color:var(--no)}.n .say2 b{background:var(--no)}
 .btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.btns .go{padding:0 10px}.btns .one{grid-column:1/-1;aspect-ratio:auto;border-radius:8px}
-.dots{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.dots i{height:8px;border-radius:4px;background:var(--line)}.dots .y{background:var(--ok)}.dots .n{background:var(--no)}
+.dots{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.dots i{height:8px;border-radius:4px;background:var(--line)}.in1 .dots i:not([class*=y]):not([class*=n]){background:rgba(22,34,58,.17)}.dots .y{background:var(--ok)}.dots .n{background:var(--no)}
 @media(max-width:1020px){.quiz{grid-template-columns:1fr 1fr}.bill{grid-column:1/-1;order:-1;min-height:340px}}@media(max-width:560px){.quiz{grid-template-columns:1fr;gap:30px}.bill{padding:22px 20px;min-height:390px}}
 
 .rent{background:var(--mist)}.rg{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(32px,6vw,92px);align-items:center}
@@ -179,7 +179,7 @@ footer{padding:28px 0;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:
 
 <!-- ═══ START ═══ -->
 <div class="page" id="p-start">
-<section class="hero"><div class="in"><div class="say"><h1 data-fr="Votre aide pour gérer vos locations au Luxembourg." data-de="Ihre Hilfe beim Vermieten in Luxemburg.">Votre aide pour gérer vos locations au Luxembourg.</h1><p data-fr="Voyez qui a payé, établissez le décompte de charges et adaptez le loyer." data-de="Sie sehen, wer bezahlt hat, rechnen die Nebenkosten ab und passen die Miete an.">Voyez qui a payé, établissez le décompte de charges et adaptez le loyer.</p><a class="go w" href="https://app.immopilot.lu/#signup=1" data-fr="Commencer gratuitement" data-de="Kostenlos starten">Commencer gratuitement</a><p class="small" data-fr="Pour un logement ou quelques-uns de plus. En français et en allemand." data-de="Für eine Wohnung oder ein paar mehr. Auf Deutsch und Französisch.">Pour un logement ou quelques-uns de plus. En français et en allemand.</p></div>
+<section class="hero"><div class="in"><div class="say"><h1 data-fr="Votre assistant pour la location privée au Luxembourg." data-de="Ihr Assistent für private Vermietung in Luxemburg.">Votre assistant pour la location privée au Luxembourg.</h1><p data-fr="Voyez qui a payé, établissez le décompte de charges et adaptez le loyer." data-de="Sie sehen, wer bezahlt hat, rechnen die Nebenkosten ab und passen die Miete an.">Voyez qui a payé, établissez le décompte de charges et adaptez le loyer.</p><a class="go w" href="https://app.immopilot.lu/#signup=1" data-fr="Commencer gratuitement" data-de="Kostenlos starten">Commencer gratuitement</a><p class="small" data-fr="Pour un logement ou quelques-uns de plus. En français et en allemand." data-de="Für eine Wohnung oder ein paar mehr. Auf Deutsch und Französisch.">Pour un logement ou quelques-uns de plus. En français et en allemand.</p></div>
 <div class="dev" id="dev"><div class="lap"><div class="lid"><div class="scr" id="sd"></div></div><div class="base"></div></div><div class="pho"><div class="bar" aria-hidden="true"><b>9:41</b><i></i><svg viewBox="0 0 46 12"><path d="M0 9h3v3H0zM5 6h3v6H5zM10 3h3v9h-3zM15 0h3v12h-3z"/><rect x="24.5" y=".5" width="18" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="26.5" y="2.5" width="14" height="7" rx="1.5"/><path d="M44 4h1.5v4H44z"/></svg></div><div class="scr" id="sm"></div></div></div>
 <div class="look"><div class="views" role="tablist" id="views"></div><p id="cap" aria-live="polite"></p></div><p class="bu" data-fr="Toutes les personnes, tous les biens et tous les montants sont fictifs. Toute ressemblance avec des personnes ou des biens réels serait purement fortuite." data-de="Alle Personen, Immobilien und Beträge sind frei erfunden. Ähnlichkeiten mit tatsächlichen Personen oder Immobilien wären rein zufällig.">Toutes les personnes, tous les biens et tous les montants sont fictifs. Toute ressemblance avec des personnes ou des biens réels serait purement fortuite.</p></div></section>
 
@@ -239,8 +239,8 @@ footer{padding:28px 0;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:
 // Texte im HTML: data-fr / data-de. Texte in den Rechnern: unten in T. Rechtstexte: unten in LEGAL.
 const lang=location.pathname.includes('/de/')?'de':'fr';
 const META={
- fr:{title:'immopilot – Gestion immobilière pour propriétaires privés au Luxembourg',desc:'Décompte de charges, adaptation de loyer et baux au Luxembourg : immopilot aide les propriétaires privés avec un logement ou quelques-uns de plus. Gratuit pendant la phase bêta.',og:'immopilot – Gestion immobilière au Luxembourg',ogd:'Loyers, baux et décomptes de charges en un seul endroit. Conçu pour les propriétaires privés au Luxembourg.',loc:'fr_LU',alt:'de_LU',url:'https://immopilot.lu/'},
- de:{title:'immopilot – Immobilienverwaltung für private Vermieter in Luxemburg',desc:'Nebenkosten abrechnen, Miete anpassen, Mietverträge im Blick: immopilot hilft privaten Vermietern in Luxemburg mit einer Wohnung oder ein paar mehr. In der Beta-Phase kostenlos.',og:'immopilot – Immobilienverwaltung in Luxemburg',ogd:'Mieten, Mietverhältnisse und Nebenkostenabrechnung an einem Ort. Gemacht für private Vermieter in Luxemburg.',loc:'de_LU',alt:'fr_LU',url:'https://immopilot.lu/de/'}};
+ fr:{title:'immopilot – Gestion immobilière pour propriétaires privés au Luxembourg',desc:'Décompte de charges, adaptation de loyer et baux au Luxembourg : immopilot aide les propriétaires privés avec un logement ou quelques-uns de plus. Gratuit pendant la phase bêta.',og:'immopilot – Gestion immobilière au Luxembourg',ogd:'Loyers, baux et décomptes de charges en un seul endroit. Pour les propriétaires privés au Luxembourg.',loc:'fr_LU',alt:'de_LU',url:'https://immopilot.lu/'},
+ de:{title:'immopilot – Immobilienverwaltung für private Vermieter in Luxemburg',desc:'Nebenkosten abrechnen, Miete anpassen, Mietverträge im Blick: immopilot hilft privaten Vermietern in Luxemburg mit einer Wohnung oder ein paar mehr. In der Beta-Phase kostenlos.',og:'immopilot – Immobilienverwaltung in Luxemburg',ogd:'Mieten, Mietverhältnisse und Nebenkostenabrechnung an einem Ort. Für private Vermieter in Luxemburg.',loc:'de_LU',alt:'fr_LU',url:'https://immopilot.lu/de/'}};
 function applyLang(){
  const M=META[lang],set=(s,v)=>{const m=document.querySelector(s);if(m)m.setAttribute('content',v)};
  document.documentElement.lang=lang;document.title=M.title;
