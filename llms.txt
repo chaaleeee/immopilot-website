@@ -19,5 +19,5 @@
 - Contacts : locataires, propriétaires, héritiers / Kontakte: Mieter, Eigentümer, Erben
 
 ## Statut / Stand
-- Ouvert à tous : 30 jours gratuits, puis gratuit avec un seul logement ; données hébergées en Europe. / Für alle offen: 30 Tage kostenlos, danach mit einer Wohnung weiter kostenlos; Daten in Europa gehostet.
+- Phase bêta : accès sur demande, gratuit ; données hébergées en Europe. / Beta-Phase: Zugang auf Anfrage, kostenlos; Daten in Europa gehostet.
 - Mentions légales, CGU et politique de confidentialité : https://immopilot.lu/#impressum · https://immopilot.lu/#agb · https://immopilot.lu/#datenschutz
