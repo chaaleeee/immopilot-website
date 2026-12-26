@@ -4,6 +4,9 @@
 
 - Site (FR): https://immopilot.lu/
 - Site (DE): https://immopilot.lu/de/
+- Décompte de charges / Nebenkosten: https://immopilot.lu/charges/ · https://immopilot.lu/de/nebenkosten/
+- Adaptation de loyer / Mieterhöhung: https://immopilot.lu/loyer/ · https://immopilot.lu/de/mieterhoehung/
+- Logement hérité / Geerbte Wohnung: https://immopilot.lu/heritage/ · https://immopilot.lu/de/geerbt/
 - App: https://app.immopilot.lu/
 - Contact: moien@immopilot.lu
 
@@ -16,5 +19,5 @@
 - Contacts : locataires, propriétaires, héritiers / Kontakte: Mieter, Eigentümer, Erben
 
 ## Statut / Stand
-- Phase bêta, gratuit pour les testeurs ; données hébergées en Europe. / Beta-Phase, kostenlos für Tester; Daten in Europa gehostet.
+- Ouvert à tous : 30 jours gratuits, puis gratuit avec un seul logement ; données hébergées en Europe. / Für alle offen: 30 Tage kostenlos, danach mit einer Wohnung weiter kostenlos; Daten in Europa gehostet.
 - Mentions légales, CGU et politique de confidentialité : https://immopilot.lu/#impressum · https://immopilot.lu/#agb · https://immopilot.lu/#datenschutz
