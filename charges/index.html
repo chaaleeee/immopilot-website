@@ -366,6 +366,8 @@ const LEGAL = {
         <p class="modal-p">En cas de litige, vous pouvez contacter la <strong>CNPD</strong> (Commission nationale pour la protection des données) : <a href="https://cnpd.public.lu" target="_blank">cnpd.public.lu</a></p>
         <h3 class="modal-h3">7. Cookies</h3>
         <p class="modal-p">immopilot utilise uniquement des cookies techniques nécessaires au fonctionnement de l'application (session, préférences de langue). Aucun cookie publicitaire ou de tracking tiers n'est utilisé.</p>
+        <p class="modal-p">Nous comptons les visites sur immopilot.lu sans cookies : seulement combien de fois une page est ouverte par jour et d'où vient la visite, par exemple de Google. Ce comptage n'enregistre ni adresse IP, ni appareil, ni personne.</p>
+        <p class="modal-p">Les questions posées à Immobuddy sont résumées en un thème général, sans nom ni compte, afin d'améliorer l'aide.</p>
         <h3 class="modal-h3">8. Prix du marché anonymes</h3>
         <p class="modal-p">Dans l'application, la page « Prix du marché » affiche les prix au m² par commune. Si vous acceptez d'y participer, les données suivantes de vos biens sont utilisées : commune (déduite du code postal), type de bien (appartement ou maison), surface habitable, loyer actuel ou prix d'achat. Jamais l'adresse, le nom, le propriétaire ni le locataire.</p>
         <p class="modal-p">Seuls des résultats agrégés sont affichés : le prix médian par commune et le nombre de biens par tranches (1–5, 6–10, 11–20, plus de 20). Un prix peut reposer sur un seul bien ; nous ne publions ni l'identité des participants ni le nombre exact. Les prix de la communauté ne sont visibles que pour les utilisateurs qui participent eux-mêmes.</p>
@@ -412,6 +414,8 @@ const LEGAL = {
         <p class="modal-p">Bei Beschwerden können Sie sich an die <strong>CNPD</strong> (Nationale Kommission für den Datenschutz) wenden: <a href="https://cnpd.public.lu" target="_blank">cnpd.public.lu</a></p>
         <h3 class="modal-h3">7. Cookies</h3>
         <p class="modal-p">immopilot verwendet ausschließlich technisch notwendige Cookies für den Betrieb der Anwendung (Session, Spracheinstellungen). Es werden keine Werbe- oder Tracking-Cookies verwendet.</p>
+        <p class="modal-p">Besuche auf immopilot.lu zählen wir ohne Cookies: nur wie oft eine Seite am Tag geöffnet wird und woher der Besuch kommt, zum Beispiel von Google. IP-Adresse, Gerät und Person speichert diese Zählung nicht.</p>
+        <p class="modal-p">Fragen an Immobuddy fassen wir zu einem allgemeinen Thema zusammen, ohne Namen und ohne Konto, damit die Hilfe besser wird.</p>
         <h3 class="modal-h3">8. Anonyme Marktpreise</h3>
         <p class="modal-p">In der App zeigt die Seite „Marktpreise“ Quadratmeterpreise je Gemeinde. Wenn Sie der Teilnahme zustimmen, werden folgende Angaben Ihrer Immobilien verwendet: Gemeinde (aus der Postleitzahl), Art (Wohnung oder Haus), Wohnfläche, aktuelle Miete bzw. Kaufpreis. Nie Adresse, Name, Besitzer oder Mieter.</p>
         <p class="modal-p">Angezeigt werden nur zusammengefasste Ergebnisse: der mittlere Preis (Median) je Gemeinde und die Anzahl der Immobilien in Stufen (1–5, 6–10, 11–20, über 20). Ein Preis kann auf einer einzigen Immobilie beruhen; wer teilnimmt und die genaue Anzahl veröffentlichen wir nicht. Die Preise der Gemeinschaft sehen nur Nutzer, die selbst teilnehmen.</p>
@@ -518,6 +522,12 @@ function go(first){const h=decodeURIComponent(location.hash.slice(1)),k=ALT[h];
  const o=lang==='fr'?'de':'fr',b=$('langBtn');b.textContent=o.toUpperCase();b.lang=b.hreflang=o;b.setAttribute('aria-label',o==='de'?'Deutsch':'Français');b.href=ADR[page][o]+(c?'#'+h:'');
  const to=!c&&h&&document.getElementById(h);if(to)to.scrollIntoView();else if(!first)scrollTo({top:0,behavior:'instant'})}
 addEventListener('hashchange',()=>go());go(true);
+
+// ─── BESUCHE ZÄHLEN ─── ohne Cookies: nur Seite, Sprache und grobe Herkunft. Der Schlüssel ist der öffentliche, der auch in der App steht.
+(()=>{const n=performance.getEntriesByType('navigation')[0];if(!/(^|\.)immopilot\.lu$/.test(location.hostname)||navigator.webdriver||(n&&n.type!=='navigate'))return;
+ let r='';try{r=new URL(document.referrer).hostname}catch{}
+ const q=!r?'direkt':/(^|\.)immopilot\.lu$/.test(r)?'intern':/(^|\.)google\./.test(r)?'google':/(^|\.)(bing|duckduckgo|ecosia|qwant|yahoo|startpage|search\.brave)\./.test(r)?'suche':/(chatgpt|openai|claude|perplexity|gemini|copilot|mistral)\./.test(r)?'ki':/(facebook|instagram|linkedin|lnkd|reddit|youtube|tiktok|t)\.(com|in|co)$/.test(r)?'sozial':'andere';
+ fetch('https://womdbeseubemmfqoptnr.supabase.co/rest/v1/rpc/count_visit',{method:'POST',keepalive:true,headers:{apikey:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndvbWRiZXNldWJlbW1mcW9wdG5yIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzIwMzM3MjcsImV4cCI6MjA4NzYwOTcyN30.QmqyRwJXc2KM7RIT1_2Y8rNywq5QwlPsinYxSN1ZUJg','content-type':'application/json'},body:JSON.stringify({p_page:page,p_lang:lang,p_source:q})}).catch(()=>{})})();
 </script>
 
 
