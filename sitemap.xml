@@ -65,4 +65,180 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/geerbt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/heritage/"/>
   </url>
+  <url>
+    <loc>https://immopilot.lu/questions/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/peinture-fin-de-bail/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/peinture-fin-de-bail/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/streichen-nach-auszug/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/peinture-fin-de-bail/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/streichen-nach-auszug/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/peinture-fin-de-bail/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/streichen-nach-auszug/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/peinture-fin-de-bail/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/garantie-locative-charges/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/garantie-locative-charges/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/kaution-nebenkosten/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/garantie-locative-charges/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/kaution-nebenkosten/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/garantie-locative-charges/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/kaution-nebenkosten/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/garantie-locative-charges/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/quand-augmenter-loyer/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/quand-augmenter-loyer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/wann-miete-erhoehen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/quand-augmenter-loyer/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/wann-miete-erhoehen/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/quand-augmenter-loyer/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/wann-miete-erhoehen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/quand-augmenter-loyer/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/loyer-maximum/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/loyer-maximum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/wie-hoch-miete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/loyer-maximum/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/wie-hoch-miete/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/loyer-maximum/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/wie-hoch-miete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/loyer-maximum/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/charges-locataire/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/charges-locataire/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/welche-nebenkosten-zahlt-mieter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/charges-locataire/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/welche-nebenkosten-zahlt-mieter/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/charges-locataire/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/welche-nebenkosten-zahlt-mieter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/charges-locataire/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/garantie-locative/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/garantie-locative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/kaution-hoehe-rueckgabe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/garantie-locative/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/kaution-hoehe-rueckgabe/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/garantie-locative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/kaution-hoehe-rueckgabe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/garantie-locative/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/loyer-impaye/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/loyer-impaye/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/miete-kommt-nicht/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/loyer-impaye/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/miete-kommt-nicht/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/loyer-impaye/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/miete-kommt-nicht/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/loyer-impaye/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/resilier-bail/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/resilier-bail/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/mietvertrag-kuendigen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/resilier-bail/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/mietvertrag-kuendigen/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/resilier-bail/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/mietvertrag-kuendigen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/resilier-bail/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/que-doit-contenir-bail/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/que-doit-contenir-bail/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/was-gehoert-in-mietvertrag/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/que-doit-contenir-bail/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/was-gehoert-in-mietvertrag/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/que-doit-contenir-bail/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/was-gehoert-in-mietvertrag/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/que-doit-contenir-bail/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/questions/declarer-loyers/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/declarer-loyers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/miete-versteuern/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/declarer-loyers/"/>
+  </url>
+  <url>
+    <loc>https://immopilot.lu/de/fragen/miete-versteuern/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/questions/declarer-loyers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/fragen/miete-versteuern/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://immopilot.lu/questions/declarer-loyers/"/>
+  </url>
 </urlset>

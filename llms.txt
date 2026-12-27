@@ -7,6 +7,7 @@
 - Décompte de charges / Nebenkosten: https://immopilot.lu/charges/ · https://immopilot.lu/de/nebenkosten/
 - Adaptation de loyer / Mieterhöhung: https://immopilot.lu/loyer/ · https://immopilot.lu/de/mieterhoehung/
 - Logement hérité / Geerbte Wohnung: https://immopilot.lu/heritage/ · https://immopilot.lu/de/geerbt/
+- Questions fréquentes / Häufige Fragen: https://immopilot.lu/questions/ · https://immopilot.lu/de/fragen/
 - App: https://app.immopilot.lu/
 - Contact: moien@immopilot.lu
 

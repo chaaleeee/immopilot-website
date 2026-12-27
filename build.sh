@@ -7,7 +7,7 @@ CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 [ -x "$CHROME" ] || CHROME="$(command -v google-chrome || command -v chromium || ls /opt/pw-browsers/chromium 2>/dev/null || true)"
 [ -n "$CHROME" ] || { echo "FEHLER: Chrome nicht gefunden"; exit 1; }
 [ "$(id -u)" = 0 ] && NS=--no-sandbox || NS=
-SEITEN="charges loyer heritage de de/nebenkosten de/mieterhoehung de/geerbt"
+SEITEN="charges loyer heritage de de/nebenkosten de/mieterhoehung de/geerbt questions de/fragen questions/peinture-fin-de-bail de/fragen/streichen-nach-auszug questions/garantie-locative-charges de/fragen/kaution-nebenkosten questions/quand-augmenter-loyer de/fragen/wann-miete-erhoehen questions/loyer-maximum de/fragen/wie-hoch-miete questions/charges-locataire de/fragen/welche-nebenkosten-zahlt-mieter questions/garantie-locative de/fragen/kaution-hoehe-rueckgabe questions/loyer-impaye de/fragen/miete-kommt-nicht questions/resilier-bail de/fragen/mietvertrag-kuendigen questions/que-doit-contenir-bail de/fragen/was-gehoert-in-mietvertrag questions/declarer-loyers de/fragen/miete-versteuern"
 # FAQ-Markup (FR) statisch in index.html schreiben, damit es ohne JavaScript lesbar ist
 python3 - <<'PY'
 import re, json, html
@@ -35,7 +35,17 @@ done
 python3 - <<'PY'
 import datetime
 W='https://immopilot.lu'; T=datetime.date.today().isoformat()
-P=[('/','/de/','1.0'),('/charges/','/de/nebenkosten/','0.8'),('/loyer/','/de/mieterhoehung/','0.8'),('/heritage/','/de/geerbt/','0.8')]
+P=[('/','/de/','1.0'),('/charges/','/de/nebenkosten/','0.8'),('/loyer/','/de/mieterhoehung/','0.8'),('/heritage/','/de/geerbt/','0.8'),('/questions/','/de/fragen/','0.8'),
+   ('/questions/peinture-fin-de-bail/','/de/fragen/streichen-nach-auszug/','0.7'),
+   ('/questions/garantie-locative-charges/','/de/fragen/kaution-nebenkosten/','0.7'),
+   ('/questions/quand-augmenter-loyer/','/de/fragen/wann-miete-erhoehen/','0.7'),
+   ('/questions/loyer-maximum/','/de/fragen/wie-hoch-miete/','0.7'),
+   ('/questions/charges-locataire/','/de/fragen/welche-nebenkosten-zahlt-mieter/','0.7'),
+   ('/questions/garantie-locative/','/de/fragen/kaution-hoehe-rueckgabe/','0.7'),
+   ('/questions/loyer-impaye/','/de/fragen/miete-kommt-nicht/','0.7'),
+   ('/questions/resilier-bail/','/de/fragen/mietvertrag-kuendigen/','0.7'),
+   ('/questions/que-doit-contenir-bail/','/de/fragen/was-gehoert-in-mietvertrag/','0.7'),
+   ('/questions/declarer-loyers/','/de/fragen/miete-versteuern/','0.7')]
 o='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
 for fr,de,pr in P:
     for u in (fr,de):
