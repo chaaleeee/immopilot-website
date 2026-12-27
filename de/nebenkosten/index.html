@@ -214,7 +214,7 @@ const ADR={start:{fr:'/',de:'/de/'},nk:{fr:'/charges/',de:'/de/nebenkosten/'},mi
 const page=Object.keys(ADR).find(k=>k!=='start'&&location.pathname.replace(/(index\.html|\/)?$/,'/')===ADR[k][lang])||'start';
 const META={
  start:{fr:{title:'immopilot – Gestion immobilière pour propriétaires privés au Luxembourg',desc:'Décompte de charges, adaptation de loyer et baux au Luxembourg : immopilot aide les propriétaires privés avec un logement ou quelques-uns de plus. Accès sur demande.',og:'immopilot – Gestion immobilière au Luxembourg',ogd:'Loyers, baux et décomptes de charges en un seul endroit. Pour les propriétaires privés au Luxembourg.'},
-  de:{title:'immopilot – Immobilienverwaltung für private Vermieter in Luxemburg',desc:'Nebenkosten abrechnen, Miete anpassen, Mietverträge im Blick: immopilot hilft privaten Vermietern in Luxemburg mit einer Wohnung oder ein paar mehr. Zugang auf Anfrage.',og:'immopilot – Immobilienverwaltung in Luxemburg',ogd:'Mieten, Mietverhältnisse und Nebenkostenabrechnung an einem Ort. Für private Vermieter in Luxemburg.'}},
+  de:{title:'immopilot – Immobilienverwaltung für private Vermieter in Luxemburg',desc:'Nebenkosten abrechnen, Miete anpassen, Mietverträge im Blick: immopilot hilft privaten Vermietern in Luxemburg mit einer Wohnung oder ein paar mehr. Zugang auf Anfrage.',og:'immopilot – Immobilienverwaltung in Luxemburg',ogd:'Mieten, Mietverträge und Nebenkostenabrechnung an einem Ort. Für private Vermieter in Luxemburg.'}},
  nk:{fr:{title:'Décompte de charges au Luxembourg : qui paie quoi ? – immopilot',desc:'Décompte de charges locatives au Luxembourg : ce que paie le locataire, ce qui reste au propriétaire, et comment calculer avec les millièmes et les jours. Avec un quiz.'},
   de:{title:'Nebenkosten abrechnen in Luxemburg: Wer zahlt was? – immopilot',desc:'Nebenkostenabrechnung in Luxemburg: was der Mieter zahlt, was beim Vermieter bleibt, und wie Sie mit Tausendsteln und Tagen rechnen. Mit Quiz.'}},
  miete:{fr:{title:'Augmentation de loyer au Luxembourg : calculer date et montant – immopilot',desc:'À partir de quand et de combien pouvez-vous augmenter le loyer au Luxembourg ? Calculez gratuitement la date et le nouveau montant : 24 mois, 10 %, 5 %.'},
@@ -249,7 +249,7 @@ const MON={de:['Januar','Februar','März','April','Mai','Juni','Juli','August','
 const T={
 fr:{
  dev:['sur ordinateur','sur téléphone'],
- views:[['uebersicht','Aperçu','Qui a payé, ce qui reste ouvert et quel loyer peut bientôt être adapté.'],['immobilien','Biens','Chaque bien avec ses locataires. Vous voyez tout de suite où un loyer manque.'],['abrechnung','Décompte','Saisir les coûts, vérifier la répartition, créer un PDF pour chaque locataire.'],['mieterhoehung','Loyer','Saisir le pourcentage, vérifier la date, télécharger la lettre en français ou en allemand.'],['vertrag','Baux','Loyer, bail, charges et courriers de chaque locataire en un seul endroit.'],['steuer','Rapports','Rapport annuel et aide pour remplir les modèles 190 et 210.']],
+ views:[['uebersicht','Tableau de bord','Qui a payé, ce qui reste ouvert et quel loyer peut bientôt être adapté.'],['immobilien','Immeubles','Chaque bien avec ses locataires. Vous voyez tout de suite où un loyer manque.'],['abrechnung','Décomptes','Saisir les coûts, vérifier la répartition, créer un PDF pour chaque locataire.'],['mieterhoehung','Loyer','Saisir le pourcentage, vérifier la date, télécharger la lettre en français ou en allemand.'],['vertrag','Baux','Loyer, bail, charges et courriers de chaque locataire en un seul endroit.'],['steuer','Rapports','Rapport annuel et aide pour remplir les modèles 190 et 210.']],
  quiz:[["Assurance de l'immeuble",'v',"L'assurance incendie et responsabilité civile de l'immeuble revient au propriétaire."],['Ramonage','m',"Cela fait partie de l'entretien courant."],['Location des compteurs de chauffage','v','La location et le relevé des compteurs restent au propriétaire.'],["Entretien de l'ascenseur",'m','Sauf si votre locataire habite au rez-de-chaussée.'],['Certificat de performance énergétique','v','Il est toujours payé par le propriétaire.'],['Taxe communale sur les déchets','m','Les taxes communales, comme les déchets et la canalisation, sont payées par le locataire.'],['Déneigement','m',"Cela fait partie de l'entretien courant."],['Nouvelle installation de chauffage','v','Les grosses réparations reviennent au propriétaire.']],
  leer:'Pas encore de facture',right:'juste',wrong:'faux',ansd:'réponse',of:(a)=>`${a} réponses sur 8`,
  score:k=>`${k} sur 8`,s8:'Sans faute. Vous pouvez faire votre décompte tout de suite.',s5:'Bien joué. Pour le reste, immopilot vous aide.',s0:'Pas de souci, immopilot est là pour ça.',again:'Recommencer',
@@ -385,7 +385,7 @@ const LEGAL = {
           <li>Name und E-Mail-Adresse bei einer Zugangsanfrage</li>
           <li>Name und Telefonnummer, wenn Sie um einen Rückruf bitten</li>
           <li>Vor- und Nachname, Ortschaft, Adresse (freiwillig) sowie Geburtsdatum (Nutzerprofil – für statistische Zwecke und Geburtstags-E-Mail)</li>
-          <li>Eingegebene Immobiliendaten (Objekte, Mietverhältnisse, Mieter)</li>
+          <li>Eingegebene Immobiliendaten (Objekte, Mietverträge, Mieter)</li>
           <li>Technische Nutzungsdaten (Logs, Zeitstempel)</li>
         </ul>
         <h3 class="modal-h3">3. Zwecke und Rechtsgrundlagen</h3>
@@ -451,11 +451,11 @@ const LEGAL = {
       body: `
         <p class="modal-p">Stand: Dezember 2026</p>
         <h3 class="modal-h3">1. Gegenstand</h3>
-        <p class="modal-p">immopilot ist eine Online-Anwendung, die Vermieter in Luxemburg bei der Verwaltung von Immobilien, Mietverhältnissen, Mieten und Nebenkostenabrechnungen unterstützt. Diese Bedingungen gelten für die Nutzung von app.immopilot.lu. Der Anbieter ist im Impressum genannt.</p>
+        <p class="modal-p">immopilot ist eine Online-Anwendung, die Vermieter in Luxemburg bei der Verwaltung von Immobilien, Mietverträgen, Mieten und Nebenkostenabrechnungen unterstützt. Diese Bedingungen gelten für die Nutzung von app.immopilot.lu. Der Anbieter ist im Impressum genannt.</p>
         <h3 class="modal-h3">2. Konto und Testzeit</h3>
         <p class="modal-p">Für die Nutzung ist ein persönliches Konto nötig. In der Beta-Phase gibt es den Zugang auf Anfrage: Wir schalten jede E-Mail-Adresse persönlich frei, ein Anspruch darauf besteht nicht. Während der in Ihrer Einladung genannten Dauer sind alle Funktionen kostenlos. Aus der Testzeit wird kein Abo: Ohne Ihre Bestellung wird nichts berechnet. immopilot ist noch in der Beta-Phase; der Dienst wird „wie besehen“ bereitgestellt und kann sich ändern, unterbrochen oder angepasst werden.</p>
         <h3 class="modal-h3">3. Tarife und Preise</h3>
-        <p class="modal-p">Eine Gratis-Stufe erlaubt eine Immobilie und ein Mietverhältnis, auch nach der Testzeit. Pro gibt es als Jahres- oder Monatsabo; eine Nebenkostenabrechnung kann auch einzeln gekauft werden. Die geltenden Preise werden vor jedem Kauf in der App angezeigt. Die Zahlung wird über Stripe abgewickelt.</p>
+        <p class="modal-p">Eine Gratis-Stufe erlaubt eine Immobilie und einen Mietvertrag, auch nach der Testzeit. Pro gibt es als Jahres- oder Monatsabo; eine Nebenkostenabrechnung kann auch einzeln gekauft werden. Die geltenden Preise werden vor jedem Kauf in der App angezeigt. Die Zahlung wird über Stripe abgewickelt.</p>
         <h3 class="modal-h3">4. Laufzeit und Kündigung</h3>
         <p class="modal-p">Abos verlängern sich automatisch um dieselbe Laufzeit. Sie können jederzeit in der App kündigen (Einstellungen, Abonnement); die Kündigung wirkt zum Ende des laufenden Zeitraums. Ihr Konto können Sie jederzeit löschen.</p>
         <h3 class="modal-h3">5. Widerrufsrecht</h3>

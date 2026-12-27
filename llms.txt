@@ -1,6 +1,6 @@
 # immopilot
 
-> immopilot est une application web de gestion immobilière pour les propriétaires privés au Luxembourg : loyers, baux, décompte de charges, adaptation de loyer et rapport fiscal, en français et en allemand. / immopilot ist eine Web-App zur Immobilienverwaltung für private Vermieter in Luxemburg: Mieten, Mietverhältnisse, Nebenkostenabrechnung, Mieterhöhung und Steuernachweis, auf Französisch und Deutsch.
+> immopilot est une application web de gestion immobilière pour les propriétaires privés au Luxembourg : loyers, baux, décompte de charges, adaptation de loyer et rapport fiscal, en français et en allemand. / immopilot ist eine Web-App zur Immobilienverwaltung für private Vermieter in Luxemburg: Mieten, Mietverträge, Nebenkostenabrechnung, Mieterhöhung und Steuernachweis, auf Französisch und Deutsch.
 
 - Site (FR): https://immopilot.lu/
 - Site (DE): https://immopilot.lu/de/

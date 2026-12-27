@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://immopilot.lu/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/de/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/"/>
@@ -19,7 +19,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/charges/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/charges/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/nebenkosten/"/>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/de/nebenkosten/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/charges/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/nebenkosten/"/>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/loyer/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/loyer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/mieterhoehung/"/>
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/de/mieterhoehung/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/loyer/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/mieterhoehung/"/>
@@ -51,7 +51,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/heritage/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/heritage/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/geerbt/"/>
@@ -59,7 +59,7 @@
   </url>
   <url>
     <loc>https://immopilot.lu/de/geerbt/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="fr" href="https://immopilot.lu/heritage/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://immopilot.lu/de/geerbt/"/>
