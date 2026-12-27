@@ -22,7 +22,7 @@
 <meta property="og:url" content="https://immopilot.lu/de/nebenkosten/">
 <meta property="og:title" content="Nebenkosten abrechnen in Luxemburg: Wer zahlt was? – immopilot">
 <meta property="og:description" content="Nebenkostenabrechnung in Luxemburg: was der Mieter zahlt, was beim Vermieter bleibt, und wie Sie mit Tausendsteln und Tagen rechnen. Mit Quiz.">
-<meta property="og:image" content="https://immopilot.lu/img/og-de.png">
+<meta property="og:image" content="https://immopilot.lu/img/og-nk-de.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="de_LU">
@@ -33,7 +33,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Nebenkosten abrechnen in Luxemburg: Wer zahlt was? – immopilot">
 <meta name="twitter:description" content="Nebenkostenabrechnung in Luxemburg: was der Mieter zahlt, was beim Vermieter bleibt, und wie Sie mit Tausendsteln und Tagen rechnen. Mit Quiz.">
-<meta name="twitter:image" content="https://immopilot.lu/img/og-de.png">
+<meta name="twitter:image" content="https://immopilot.lu/img/og-nk-de.png">
 
 <!-- ── Schema.org SoftwareApplication ── -->
 <script type="application/ld+json">
@@ -226,7 +226,7 @@ function applyLang(){
  document.documentElement.lang=lang;document.title=M.title;
  const t=document.querySelector(`template[data-page="${page}"]`);if(t){document.getElementById('p-start').remove();t.replaceWith(t.content.cloneNode(true))}
  document.querySelectorAll('template[data-page]').forEach(e=>e.remove());
- set('meta[name="description"]',M.desc);set('meta[property="og:title"]',og);set('meta[property="og:description"]',ogd);set('meta[property="og:locale"]',lang+'_LU');set('meta[property="og:locale:alternate"]',(lang==='fr'?'de':'fr')+'_LU');set('meta[property="og:url"]',W+ADR[page][lang]);set('meta[property="og:image"]',`${W}/img/og-${lang}.png`);set('meta[name="twitter:title"]',og);set('meta[name="twitter:description"]',ogd);set('meta[name="twitter:image"]',`${W}/img/og-${lang}.png`);
+ set('meta[name="description"]',M.desc);set('meta[property="og:title"]',og);set('meta[property="og:description"]',ogd);set('meta[property="og:locale"]',lang+'_LU');set('meta[property="og:locale:alternate"]',(lang==='fr'?'de':'fr')+'_LU');set('meta[property="og:url"]',W+ADR[page][lang]);set('meta[property="og:image"]',`${W}/img/og-${page==='start'?'':page+'-'}${lang}.png`);set('meta[name="twitter:title"]',og);set('meta[name="twitter:description"]',ogd);set('meta[name="twitter:image"]',`${W}/img/og-${page==='start'?'':page+'-'}${lang}.png`);
  document.querySelector('link[rel="canonical"]').href=W+ADR[page][lang];
  document.querySelectorAll('link[hreflang]').forEach(e=>e.href=W+ADR[page][e.hreflang==='de'?'de':'fr']);
  document.querySelectorAll('[data-p]').forEach(a=>a.setAttribute('href',ADR[a.dataset.p][lang]));
@@ -304,7 +304,7 @@ const now=new Date(),Y=now.getFullYear();$('rm').innerHTML=L.map((m,i)=>`<option
 let rlang='fr';
 function rent(){const last=+$('ry').value*12+ +$('rm').value,cur=Y*12+now.getMonth(),min=last+24,eff=Math.max(min,cur+1),left=min-cur,p=+$('rp').value,old=num($('rr')),neu=Math.floor(old*(100+p)+1e-6)/100,em=eff%12,ey=Math.floor(eff/12),lm=+$('rm').value,ly=$('ry').value,ps=p.toLocaleString('de-DE');
  $('pct').textContent=ps+'\u00a0%';$('ra').textContent=left<=0?T.now:`${L[em]} ${ey}`;$('rb').textContent=left<=0?T.done:T.left(left);$('rc').textContent=e2(neu);$('rd').textContent=T.more(e2(Math.round((neu-old)*100)/100));
- $('rl').lang=rlang;$('rl').textContent=rlang==='fr'?`Objet : augmentation de loyer au 1er ${F[em]} ${ey}\n\nMadame, Monsieur,\n\nJe vous informe par la présente d'une adaptation du loyer de l'appartement que vous louez au ______________________.\n\nLa dernière augmentation ayant eu lieu le 1er ${F[lm]} ${ly}, je vous prie de bien vouloir virer, à partir du 1er ${F[em]} ${ey}, la somme de ${e2(neu)} au titre du loyer ainsi que ________ € au titre de l'avance sur charges, soit un montant mensuel total de ________ €.\n\nEn espérant que cette adaptation retiendra votre accord, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.`:`Betreff: Mieterhöhung zum 1. ${MON.de[em]} ${ey}\n\nSehr geehrte Damen und Herren,\n\nhiermit teile ich Ihnen eine Anpassung der Miete für die von Ihnen gemietete Wohnung in ______________________ mit.\n\nDie letzte Erhöhung erfolgte zum 1. ${MON.de[lm]} ${ly}. Ich bitte Sie, ab dem 1. ${MON.de[em]} ${ey} einen Betrag von ${e2(neu)} als Miete sowie ________ € als Nebenkostenvorauszahlung zu überweisen, insgesamt also eine monatliche Zahlung von ________ €.\n\nIn der Hoffnung auf Ihr Einverständnis verbleibe ich mit freundlichen Grüßen.`}
+ $('rl').lang=rlang;$('rl').textContent=rlang==='fr'?`Augmentation de loyer au 1er ${F[em]} ${ey}\n\nMadame, Monsieur,\n\nJe vous informe par la présente d'une adaptation du loyer de l'appartement que vous louez au ______________________.\n\nLa dernière augmentation ayant eu lieu le 1er ${F[lm]} ${ly}, je vous prie de bien vouloir virer, à partir du 1er ${F[em]} ${ey}, la somme de ${e2(neu)} au titre du loyer ainsi que ________ € au titre de l'avance sur charges, soit un montant mensuel total de ________ €.\n\nEn espérant que cette adaptation retiendra votre accord, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.`:`Mieterhöhung zum 1. ${MON.de[em]} ${ey}\n\nSehr geehrte Damen und Herren,\n\nhiermit teile ich Ihnen eine Anpassung der Miete für die von Ihnen gemietete Wohnung in ______________________ mit.\n\nDie letzte Erhöhung erfolgte zum 1. ${MON.de[lm]} ${ly}. Ich bitte Sie, ab dem 1. ${MON.de[em]} ${ey} einen Betrag von ${e2(neu)} als Miete sowie ________ € als Nebenkostenvorauszahlung zu überweisen, insgesamt also eine monatliche Zahlung von ________ €.\n\nIn der Hoffnung auf Ihr Einverständnis verbleibe ich mit freundlichen Grüßen.`}
 $('rf').oninput=rent;$('rf').onsubmit=e=>e.preventDefault();const lg=x=>{rlang=x;$('lf').setAttribute('aria-selected',x==='fr');$('ld').setAttribute('aria-selected',x==='de');rent()};$('lf').onclick=()=>lg('fr');$('ld').onclick=()=>lg('de');lg(lang);
 }
 
